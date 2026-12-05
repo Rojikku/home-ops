@@ -49,7 +49,7 @@ spec:
         repository: woodpeckerci/woodpecker-server
         pullPolicy: IfNotPresent
         # tag: v0.15.9
-        tag: next@sha256:ae286e33f7ce537912ecbe43ce425a59648e196494b68d4f3cd751204a0e08d0
+        tag: next@sha256:53468de977c209cb65dc64b8a21a3444aba934d9682cb05fb3934596b7009f90
 
       persistentVolume:
         storageClass: ceph-block
