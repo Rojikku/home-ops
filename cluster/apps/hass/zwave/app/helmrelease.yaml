@@ -40,7 +40,7 @@ spec:
           main:
             image:
               repository: ghcr.io/zwave-js/zwave-js-ui
-              tag: 9.12.0@sha256:b3e81d29666116cdc8a5e80e9b57af73f04af627f84bf23cb2d6a6b050de61dc
+              tag: 11.28.0@sha256:c57c3d822a232d8ac8f3486924c69ea31922be6306fe521f09defb94811d453a
             env:
               TZ: "${TIMEZONE}"
             probes:
